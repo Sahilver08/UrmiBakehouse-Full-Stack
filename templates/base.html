@@ -1,0 +1,87 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Urmi Bakehouse{% endblock %}</title>
+
+    {% block css %}
+    <!-- page specific css -->
+    {% endblock %}
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <header>
+        <div class="head">
+          <div class="logo">
+            <img
+              src="{% static 'Images/Named_logo-removebg-preview.png' %}"
+              alt=""
+            />
+          </div>
+
+          <div class="properties">
+            <ul>
+              <li><a href="{% url 'index' %}">HOME</a></li>
+              <li><a href="#About">ABOUT US</a></li>
+              <li><a href="{% url 'product_list' %}">PRODUCTS</a></li>
+              <li><a href="{% url 'special' %}">SPECIAL CAKES</a></li>
+              <li><a href="#">CART</a></li>
+
+              {% if user.is_authenticated %}
+              <li><a href="{% url 'logout' %}">LOGOUT</a></li>
+              {% else %}
+              <li><a href="{% url 'login' %}">LOGIN</a></li>
+              {% endif %}
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN CONTENT -->
+      {% block content %} {% endblock %}
+
+      <!-- FOOTER -->
+      <footer>
+        <div class="container3">
+          <div class="fologo">
+            <img
+              src="{% static 'Images/Named_logo-removebg-preview.png' %}"
+              alt=""
+            />
+          </div>
+
+          <div class="footerbox">
+            <div class="fotbox">
+              <ul>
+                <li><a href="{% url 'index' %}">Home</a></li>
+                <li><a href="#About">About Us</a></li>
+                <li><a href="{% url 'product_list' %}">Products</a></li>
+                <li><a href="{% url 'special' %}">Special Cakes</a></li>
+              </ul>
+            </div>
+
+            <div class="fotbox2">
+              <h2>Connect with us</h2>
+              <ul class="imgfotbox1">
+                <li>
+                  <img src="{% static 'Images/instagram.png' %}" alt="" />
+                </li>
+                <li><img src="{% static 'Images/facebook.png' %}" alt="" /></li>
+                <li><img src="{% static 'Images/twitter.png' %}" alt="" /></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="copyright">
+            <p>© 2025 Urmi Bakehouse. All rights reserved.</p>
+            <p class="last">Designed & Developed by ZenitSu</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

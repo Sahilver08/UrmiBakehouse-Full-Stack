@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    height: auto;
+    width: 100%;
+    /* background: url(./Images/back.png); */
+    background: linear-gradient(white, rgb(241, 224, 227));
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.head {
+    height: 14vh;
+    width: 100%;
+    display: flex;
+}
+
+.logo {
+    height: 100%;
+    width: 25%;
+    background: rgb(248, 206, 212);
+
+}
+
+.logo img {
+    height: 100%;
+    width: 120px;
+}
+
+.container .properties {
+    height: 100%;
+    width: 75%;
+    background: rgb(248, 206, 212);
+}
+
+.item1 p {
+    text-align: center;
+    text-shadow: 1px 1px 8px #6f5651;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: 500;
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 115px;
+    margin-bottom: 40px;
+}
+
+.item1 .cake {
+    text-align: center;
+    text-shadow: 1px 1px 8px #6f5651;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: 500;
+    font-size: 25px;
+    margin-top: 20px;
+    margin-left: 115px;
+    margin-bottom: 40px;
+}
+
+.head ul {
+    list-style: none;
+    display: flex;
+    height: 100%;
+    justify-content: end;
+    align-items: center;
+}
+
+ul a {
+    padding: 2vh 2vw;
+    text-decoration: none;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.products ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+.products a {
+    padding: 2vh 2vw;
+    text-decoration: none;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: 500;
+    font-size: 18px;
+    font-style: unset;
+}
+
+.imgcontainer {
+    height: auto;
+    width: 100%;
+}
+
+.imgcontainer .imgbox {
+    height: 95%;
+    width: 100%;
+    /* display: flex;
+    justify-content: space-evenly;
+    align-items: center; */
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-evenly;
+    row-gap: 70px;
+}
+
+.imgbox button {
+    border: none;
+    margin-left: 55px;
+    padding: 1vh 5vw;
+    border-radius: 10px;
+    background: #4E342E;
+    color: gold;
+    font-family: cursive;
+    font-size: 18px;
+}
+
+.imgbox button:hover {
+    background: #5f4742;
+    cursor: pointer;
+}
+
+.imgbox button:active {
+    background: gold;
+    color: #4E342E;
+}
+
+.imgbox img:hover {
+    transform: scale(1.02);
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.imgcontainer img {
+    height: 300px;
+    width: 350px;
+    box-shadow: 1px 1px 8px black;
+}
+
+.container2 {
+    height: 30vh;
+    width: 100%;
+}
+
+.container2 .box {
+    height: 10vh;
+    width: 100%;
+}
+
+.container2 h2 {
+    color: #4E342E;
+    margin-left: 80px;
+    margin-top: 100px;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.container2 h3 {
+    color: #4E342E;
+    margin-left: 80px;
+    margin-right: 100px;
+    font-family: cursive;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+
+.container3 img {
+    margin-left: 55px;
+}
+
+.footerbox {
+    height: 20vh;
+    width: 100%;
+    display: flex;
+
+}
+
+.footerbox .fotbox {
+    height: 100%;
+    width: 50%;
+}
+
+.footerbox li {
+    margin: 20px 0px 20px 80px;
+    list-style: none;
+    text-decoration: none;
+    color: #4E342E;
+    font-family: cursive;
+}
+
+.footerbox a {
+    color: #4E342E;
+}
+
+.footerbox .fotbox2 {
+    height: 100%;
+    width: 50%;
+
+}
+
+.fotbox2 h2 {
+    margin-left: 65%;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.fotbox2 .imgfotbox1 {
+    height: 50px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.fotbox2 img {
+    height: 30px;
+    width: 30px;
+    margin-left: 1140%;
+
+}
+
+.copyright p {
+    margin-top: 100px;
+    text-align: center;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+.copyright .last {
+    margin-top: 18px;
+    font-size: 15px;
+    padding-bottom: 50px;
+}
+
+.imgbox .c1 {
+    margin-top: 15px;
+    height: 7vh;
+    width: 100%;
+}
+
+.c1 .name {
+    text-align: center;
+    color: #4E342E;
+    font-family: cursive;
+}
+
+.c1 .price {
+    text-align: center;
+    color: #4E342E;
+    font-family: cursive;
+    padding: 1vh 1vw;
+}

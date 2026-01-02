@@ -1,0 +1,25 @@
+{% extends 'base.html' %} {% load static %} {% block title %}Products {% endblock %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'prod.css' %}" />
+{% endblock %} {% block content %}
+<div class="imgcontainer">
+  <div class="imgbox">
+    {% for product in products %}
+    <div class="p1">
+      <img src="{{ product.image.url }}" alt="{{ product.name }}" />
+
+      <div class="c1">
+        <p class="name">{{ product.name }}</p>
+        <p class="price">Price : {{ product.price }}</p>
+
+        <a href="{% url 'add_to_cart' product.id %}">
+          <button>Add to Cart</button>
+        </a>
+      </div>
+    </div>
+    {% empty %}
+    <p>No products available.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

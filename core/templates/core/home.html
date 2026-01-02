@@ -1,0 +1,55 @@
+{% extends 'base.html' %} {% load static %} {% block title %}Home{% endblock %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'styles.css' %}" />
+{% endblock %} {% block content %}
+<main>
+  <div class="imgcontainer">
+    <div class="imgbox">
+      <img src="{% static 'Images/3.webp' %}" alt="" />
+      <img src="{% static 'Images/cs6.avif' %}" alt="" />
+      <img src="{% static 'Images/c1.webp' %}" alt="" />
+    </div>
+  </div>
+
+  <div class="container1">
+    <div class="main">
+      <h1>
+        From fluffy breads to indulgent cakes, every bite is made with love &
+        premium ingredients.
+      </h1>
+    </div>
+  </div>
+
+  <div class="imgcontainer">
+    <div class="imgbox">
+      <img src="{% static 'Images/b6.webp' %}" alt="" />
+      <img src="{% static 'Images/cheesecake1.jpeg' %}" alt="" />
+      <img src="{% static 'Images/c8.webp' %}" alt="" />
+    </div>
+  </div>
+
+  <div class="container2">
+    <div class="box">
+      <h2>About us</h2>
+    </div>
+
+    <div class="box1" id="About">
+      <h3>
+        At Urmi Bakehouse, we believe that baking is not just about making
+        food—it’s about creating happiness that can be shared. Every loaf of
+        bread, every pastry, and every cake is crafted with love, passion, and
+        the highest quality ingredients. From our soft and fluffy breads that
+        make everyday meals special to our rich, indulgent cakes that turn
+        celebrations into lifelong memories, every bite tells a story of care
+        and dedication. Our journey began with a simple dream: to bring
+        authentic flavors and freshly baked goodness to every home. Over time,
+        we’ve grown, but our promise remains the same—to deliver treats that
+        feel homemade, taste delightful, and spread joy. Whether you’re stopping
+        by for your morning bread, picking a cake for a birthday, or just
+        treating yourself to something sweet, Urmi Bakehouse is here to make
+        your moments memorable, one bite at a time.
+      </h3>
+    </div>
+  </div>
+</main>
+{% endblock %}

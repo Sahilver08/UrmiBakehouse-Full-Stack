@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    height: auto;
+    width: 100%;
+    /* background: url(./Images/back.png); */
+    background: linear-gradient(white, rgb(241, 224, 227));
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.head {
+    height: 14vh;
+    width: 100%;
+    display: flex;
+}
+
+.logo {
+    height: 100%;
+    width: 25%;
+    background: rgb(248, 206, 212);
+
+}
+
+.logo img {
+    height: 100%;
+    width: 120px;
+}
+
+.container .properties {
+    height: 100%;
+    width: 75%;
+    background: rgb(248, 206, 212);
+}
+
+.head ul {
+    list-style: none;
+    display: flex;
+    height: 100%;
+    justify-content: end;
+    align-items: center;
+}
+
+ul a {
+    padding: 2vh 2vw;
+    text-decoration: none;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logbox {
+    height: 85vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logbox .log {
+    border: none;
+    box-shadow: 1px 1px 8px grey;
+    height: 70vh;
+    width: 30%;
+    border-radius: 18px;
+}
+
+.header h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: cursive;
+    font-size: 40px;
+    border-radius: 18px;
+    height: 10vh;
+    width: 100%;
+    color: #4E342E;
+    /* color: gold; */
+    /* background: #4E342E; */
+}
+
+
+.input input {
+    border: none;
+    box-shadow: inset 1px 1px 8px grey;
+    font-family: cursive;
+    display: block;
+    margin: 20px auto;
+    padding: 2vh 14vh 2vh 3vh;
+    border-radius: 10px;
+}
+
+.input input:active {
+    box-shadow: 1px 1px 8px grey;
+    border: none;
+}
+
+.input button {
+    border: none;
+    box-shadow: 1px 1px 8px grey;
+    font-family: cursive;
+    font-size: 20px;
+    display: block;
+    padding: 2vh 8vw;
+    margin: 20px auto;
+    border-radius: 10px;
+    background: #4E342E;
+    color: gold;
+}
+
+.input button:hover {
+    background: #5c4742;
+    cursor: pointer;
+}
+
+.input button:active {
+    background: gold;
+    color: #4E342E;
+}
+
+.log .forget {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.forget a {
+    font-family: cursive;
+    color: rgb(23, 23, 253);
+
+}
+
+.sign h2{
+    text-align: center;
+    font-family: cursive;
+    color: #4E342E;
+    margin-top: 25px;
+}
+
+.sign button {
+    border: none;
+    box-shadow: 1px 1px 8px grey;
+    font-family: cursive;
+    font-size: 20px;
+    display: block;
+    padding: 2vh 3vw;
+    margin: 20px auto;
+    border-radius: 10px;
+    background: #4E342E;
+    color: gold;
+}
+
+.sign button:hover {
+    background: #5c4742;
+    cursor: pointer;
+}
+
+.sign button:active {
+    background: gold;
+    color: #4E342E;
+}
+.container2 {
+    height: 30vh;
+    width: 100%;
+}
+
+.container2 .box {
+    height: 10vh;
+    width: 100%;
+}
+
+.container2 h2 {
+    color: #4E342E;
+    margin-left: 80px;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.container2 h3 {
+    color: #4E342E;
+    margin-left: 80px;
+    margin-right: 100px;
+    font-family: cursive;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+.container3 {
+    height: 70vh;
+    width: 100%;
+}
+
+.container3 img {
+    margin-left: 55px;
+}
+
+.footerbox {
+    height: 20vh;
+    width: 100%;
+    display: flex;
+
+}
+
+.footerbox .fotbox {
+    height: 100%;
+    width: 50%;
+}
+
+.footerbox li {
+    margin: 20px 0px 20px 80px;
+    list-style: none;
+    text-decoration: none;
+    color: #4E342E;
+    font-family: cursive;
+}
+
+.footerbox a {
+    color: #4E342E;
+}
+
+.footerbox .fotbox2 {
+    height: 100%;
+    width: 50%;
+
+}
+
+.fotbox2 h2 {
+    margin-left: 65%;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.fotbox2 .imgfotbox1 {
+    height: 50px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.fotbox2 img {
+    height: 30px;
+    width: 30px;
+    margin-left: 1140%;
+
+}
+
+.copyright p {
+    margin-top: 100px;
+    text-align: center;
+    color: #4E342E;
+    font-family: cursive;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+.copyright .last {
+    margin-top: 18px;
+    font-size: 15px;
+}
+
+.auth-error{
+    color: red;
+    font-family: cursive;
+    text-align: center;
+    margin-top: 10px;
+}
